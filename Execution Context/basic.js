@@ -14,3 +14,7 @@
 //  it is created by linking the variable environment of the current execution context with the variable environment of its parent execution context
 //this keyword in function execution context refers to the object that is calling the function,
 //  it can be different based on how the function is called (method call, constructor call, etc.)
+
+//execution flow => microtasks->macrotask->microtasks->...
+//microtasks: promises, process.nextTick, mutation observers
+//macrotasks: setTimeout, setInterval, setImmediate, I/O operations
