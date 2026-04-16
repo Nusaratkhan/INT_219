@@ -1,0 +1,17 @@
+#box{
+    height: auto;
+    width: auto;
+    background-color: blue;
+    color: white;
+    border:2px solid palegreen;
+
+}
+.para{
+background-color: blueviolet;
+
+}
+.newPara{
+    color: rgb(230, 0, 255);
+    font-size: 20px;
+}
+

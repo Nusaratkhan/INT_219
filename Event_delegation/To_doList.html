@@ -1,0 +1,147 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>To-Do List</h2>
+        <form id="f1">
+            <input type="text" id="addtask" placeholder="enter a task..."><br><br>
+            <button >Add Task</button>
+        </form>
+        <ul id="tasklist"></ul>
+
+    </div>
+    <script src="eventdelegation.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Notebook</title>
+
+    <style>
+        body {
+    font-family: 'Courier New', monospace;
+    background: #e6e2d3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* notebook page */
+.container {
+    width: 420px;
+    padding: 20px 30px;
+    border-radius: 8px;
+
+    /* lined paper effect */
+    background: repeating-linear-gradient(
+        white,
+        white 28px,
+        #dcdcdc 29px
+    );
+
+    /* red margin line */
+    border-left: 6px solid #ff4d4d;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* title */
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* input like writing on paper */
+input {
+    width: 65%;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid #999;
+    background: transparent;
+    font-size: 16px;
+    outline: none;
+}
+
+/* button */
+button {
+    padding: 8px 12px;
+    margin-left: 10px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+/* list */
+ul {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+/* each task line */
+li {
+    padding: 8px 0;
+    font-size: 16px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* checkbox */
+.check {
+    transform: scale(1.2);
+}
+
+/* task text */
+.task-text {
+    flex: 1;
+}
+
+/* date */
+.date {
+    font-size: 10px;
+    color: gray;
+}
+
+/* delete button */
+.delete {
+    background: transparent;
+    color: red;
+    font-size: 14px;
+    cursor: pointer;
+}
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>To-Do List</h2>
+        <form id="f1">
+            <input type="text" id="addtask" placeholder="enter a task...">
+            <button>Add Task</button>
+        </form>
+        <ul id="tasklist"></ul>
+    </div>
+
+    <script src="eventdelegation.js"></script>
+</body>
+</html>
+

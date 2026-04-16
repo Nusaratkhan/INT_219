@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #productlist{
+            height: 400px;
+            width: 400px;
+            margin: 15px;
+            padding: 10px;
+            color: blueviolet;
+            background-color: aquamarine;
+            border: 10px solid blue;
+            box-sizing: border-box;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .product{
+            height: 150px;
+            width: 150px;
+            margin: 15px;
+            padding: 10px;
+            color: blueviolet;
+            background-color: orange;
+            border: 10px solid blue;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div id = "productlist">
+        <div class = "product">
+            <button class = "cartbtn">Add to Cart 1</button>
+        </div>
+        <div class="product">
+            <button class = "cartbtn">Add to Cart 2</button>
+        </div>
+    </div>
+    <script>
+        //Step 1: Select the parent container
+        let productlist1 = document.querySelector("#productlist");
+        //Step 2: Add event listener to the parent conntainer
+        productlist1.addEventListener("click",(event)=>{
+            if(event.target.classList.contains("cartbtn")){
+                console.log("Product added to cart");
+            }
+            // event.target = the button that was clicked
+            //i.e button.cartbtn
+            //event.currenttarget = the element whose event listener is running
+            //i.e parent #productlist
+        });
+
+        //Step 3: Dynamically add a new product to the list
+        let newproduct = document.createElement("div");
+        newProduct.className = "product";
+        newProduct.innerHTML = `<button class="cartbtn">Add to Cart 3</button>`;
+
+        //Step 4: Appent it to parent
+        produclist1.appendChild(newProduct);
+    </script>
+</body>
+</html>

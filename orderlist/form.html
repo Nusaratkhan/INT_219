@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body style="background-color: rgb(227, 198, 237);">
+   
+    <h2>Registration Form</h2>
+
+    <form action="/action.php" method="post">
+
+        <label>Full Name:</label><br>
+
+        <!-- input-used to take data from the user -->
+        <input type="text" name="fullname"><br><br>
+
+        <!-- lable-tag :provide a description for form <input> ele linking via for or wrapping the input to improve usability -->
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" placeholder="password"><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male<br>
+        <input type="radio" name="gender" value="female"> Female<br><br>
+
+        <label>Course:</label><br>
+        <!-- DropDown -->
+        <select name="course">
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+        </select><br><br>
+        <lable>Fab Course<br>
+        <input type="checkbox" value="Math"name="subject">Math<br>
+        <input type="checkbox" value="CSE219"name="subject">CSE219<br>
+        <input type="checkbox" value="INT222"name="subject">INT222<br>
+        <input type="checkbox" value="CSE310"name="subject">CSE310<br>
+        </lable>
+
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        <button>Click me</button>
+
+    </form> 
+</body>
+</html>

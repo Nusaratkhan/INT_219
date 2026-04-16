@@ -1,0 +1,18 @@
+/* universal selector  give all the element same color  */
+
+*{
+    background-color: blueviolet;
+
+}
+
+/* Id-select with id  */
+
+#headingone{
+    color: blue;
+}
+
+/* class selector-select all element of same name */
+.myclass{
+    color: aqua;
+}
+

@@ -1,0 +1,38 @@
+/* grid template columns it will create 3 columns with auto width and the gap between them will be 10px. The background color of the container will be aquamarine and it will have a padding of 5px. */
+
+.container {
+  display: grid;
+  grid-template-areas: 
+    "header  header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: auto auto auto;
+  gap: 10px;
+  background-color: aquamarine;
+  padding: 5px;
+}
+/* percentages means that the size of the element will be relative to the size of its parent element.
+ For example, if you set the width of an element to 50%, it will take up half of the width of its parent element. 
+ This allows for responsive design, as the size of the element will adjust based on the size of the parent element. */
+
+ .container > div {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  font-size: 30px;
+ }
+ /* grid areas is a way to name the different areas of a grid layout. 
+ It allows you to assign names to specific sections of the grid, making it easier to reference and style those sections in your CSS. */
+
+ .container div.header {
+  grid-area: header;
+  text-align: center;
+ }
+ .container div.menu {
+  grid-area: menu;
+ }
+ .container div.content {
+  grid-area: content;
+ }
+ .container div.footer {
+  grid-area: footer;
+ }

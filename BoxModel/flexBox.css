@@ -1,0 +1,25 @@
+.container{ /*parent container*/
+
+    display: flex;
+    background-color: rgb(255, 30,165);
+    width:auto;
+    /* height: auto; height and width depend on browser with the help of auto */
+
+    flex-direction: row;
+    flex-wrap:nowrap;  /*move the item into next line if wrap else in same line  */
+    justify-content: flex-start;  /*horizontal-main access  sleeping line*/
+
+    align-items: flex-start;  /* vertical allignment standing line bydefault top */
+    align-content: stretch;   /* it will not work if flex wrap as no wrap as it work in multiple line  cross axis -vertical */
+    padding: 10px;
+    border: 2px solid black;
+}
+.item{  /*child container*/
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+    width: 100px;
+}
+
+

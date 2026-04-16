@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .todolist{
+            height: 300px;
+            width: 300px;
+            margin: 15px;
+            padding:10px;
+            border: 10px solid blue;
+            background-color: mediumturquoise;
+            box-sizing: border-box;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+    
+        }
+    </style>
+</head>
+<body>
+    <div class = "todolist">
+        To-Do-List
+        <br>
+        <input type="text" placeholder="Enter a task...">
+        <br>
+        <button>Add task</button>
+    </div>
+    <script>
+        let todolist = document.querySelector(".todolist");
+        todolist.addEventListener("click",(event)=>{
+            if(event.target.tagName === "BUTTON"){
+                let input = todolist.querySelector("input");
+                let task = input.value.trim();
+                if(task !== ""){
+                    let newtask = document.createElement("div");
+                    newtask.textContent = task;
+                    todolist.appendChild(newtask);
+                    input.value = "";
+                }
+            }
+        })
+    </script>
+</body>
+</html>

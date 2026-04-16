@@ -1,0 +1,25 @@
+.container{
+    display: flex;
+    justify-content: space-around;  
+    margin-top: 20px;
+    border: 2px ;
+    padding: 10px;
+    flex-direction: row;
+
+}
+.item1,.item2,.item3{
+    background-color: rgb(181, 224, 224);
+    border: 5px ;
+    padding: 20px;
+    width: 30%;
+    border-radius: 10%;
+}
+.container-img{
+    height: auto;
+    width: auto;
+}
+.body{
+    border: 2px;
+    
+}
+
