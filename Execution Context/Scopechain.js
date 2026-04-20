@@ -43,3 +43,33 @@ outer(); // Call the outer function
 //access Rules-
 //inner functions can access its own variables, outer function variable & global variables.
 //outer fun cannot inner variable.
+
+//closure:is a function that remembers variables from its outer scope even after the outer function has finished executing.
+
+//used for: data hiding ,data closure
+
+//question
+//1.create a function that stimulates a user session tracker
+//each user should have their own private login counter that increase every time they access the session
+
+function createUserSessionTracker() {
+    let loginCount = 0;
+
+    return function() {
+        loginCount++;
+        console.log(`User has logged in ${loginCount} times.`);
+    };
+}
+
+//Each call updates the same preserved logincount value 
+//the value persists because of closer
+
+//Display internal details of the function 
+console.log(createUserSessionTracker());
+
+//create a function that returns a closure- based counter function which ,when called repeately,increments and remembers the count 
+//private counter function across calls
+
+//question 
+//create a function createBankAccount that user closures to keep a private balance and provides deposit(amount)
+//  and withdraw(amount) methods and getBalance() methods to manage it
